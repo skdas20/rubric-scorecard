@@ -1,0 +1,8 @@
+# Rubric Scorecard
+
+> Build a weighted rubric scorecard from levels you choose and see how each criterion contributes.
+
+- [Demo](https://skdas20.github.io/rubric-scorecard/)
+- [Source and setup](https://github.com/skdas20/rubric-scorecard)
+
+Static browser tool. Node.js 24 builds and tests the site. MIT license.
